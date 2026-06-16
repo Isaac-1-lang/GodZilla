@@ -4,6 +4,11 @@ Godzilla MQTT Bridge
 Reads temperature data from Arduino via Serial and publishes to MQTT broker
 """
 
+import utils.net
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 import serial
 import paho.mqtt.client as mqtt
 import json
